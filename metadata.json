@@ -1,0 +1,6 @@
+{
+  "name": "MBTI Personality Test",
+  "description": "An elegant, interactive Myers-Briggs Type Indicator (MBTI) assessment featuring friendly questions, detailed bento-style personality insights, and progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
